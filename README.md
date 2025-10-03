@@ -1,0 +1,1 @@
+# -Lecture-d-un-fichier-binaire
